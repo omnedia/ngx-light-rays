@@ -8,6 +8,7 @@ import {
   PLATFORM_ID,
   signal,
   ViewChild,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import {CommonModule, isPlatformBrowser} from '@angular/common';
 import {Mesh, Program, Renderer, Triangle} from 'ogl';
@@ -18,6 +19,7 @@ import {RaysOrigin} from './ngx-light-rays.types';
   imports: [CommonModule],
   templateUrl: './ngx-light-rays.component.html',
   styleUrl: './ngx-light-rays.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: true,
 })
 export class NgxLightRaysComponent implements AfterViewInit, OnDestroy {

@@ -16,7 +16,7 @@ View all available components at [https://ngxui.com](https://ngxui.com)
 * **Color, speed, spread, length, pulsation**, noise and distortion controls.
 * **Optional mouse-follow** with adjustable influence.
 * Renders only when visible via **IntersectionObserver** for efficiency.
-* Standalone Angular 20+ component.
+* Standalone Angular 22 component.
 
 ## Installation
 
